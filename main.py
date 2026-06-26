@@ -1,1 +1,1 @@
-print("Hello Mini Project")
+#Planned to display menu
